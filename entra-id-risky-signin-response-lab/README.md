@@ -2,7 +2,7 @@
 
 Hands-on lab in Microsoft Entra ID (P2 trial) where I simulated a credential-compromise attack against a test user, watched Conditional Access and Identity Protection respond, investigated the event like a help desk / SOC analyst, and remediated the account.
 
-📺 **Full walkthrough video (13 min):** [Watch on LinkedIn](LINKEDIN_POST_URL_HERE)
+📺 **Full walkthrough video (13 min):** [Watch on LinkedIn]([LINKEDIN_POST_URL_HERE](https://lnkd.in/p/ev2AJZqc)
 
 > All tenant domains, email addresses, object/request/correlation IDs, IP addresses and saved-password prompts are blurred in the video and screenshots.
 
